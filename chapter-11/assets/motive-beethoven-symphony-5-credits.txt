@@ -1,0 +1,10 @@
+Music: Ludwig van Beethoven · Symphony No. 5, first movement, opening excerpt
+Recording: Skidmore College Orchestra · recording released into the public domain; attribution retained.
+Source: Wikimedia Commons / Musopen · links and full credits beside the chapter video
+Score: Mutopia Project · public-domain edition by Stelios Samelis; adapted by Johannes Heinecke
+Edits: Opening measures 1–21 excerpted; leading background noise removed and a short closing fade added during the fermata decay. Violin I and II cropped from the public-domain orchestral score; synchronized motive labels added. Recording released into the public domain by its source; new teaching video dedicated under CC0 1.0.
+Teaching edition: James Sepulvado · CC0 1.0 public-domain dedication
+Recording source: https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_symphony_no._5_in_c_minor,_op._67_-_i._allegro_con_brio.ogg
+Score source: https://www.mutopiaproject.org/ftp/BeethovenLv/O67/Symphony5_1/Symphony5_1-a4.pdf
+Video license: https://creativecommons.org/publicdomain/zero/1.0/
+Recording public-domain status: https://creativecommons.org/publicdomain/mark/1.0/

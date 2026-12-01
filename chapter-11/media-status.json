@@ -48,10 +48,10 @@
     "id": "F-6",
     "title": "Beethoven: Symphony No. 5, opening",
     "kind": "sourced",
-    "audio": "assets/f-6.mp3",
-    "video": null,
+    "audio": "assets/motive-beethoven-symphony-5.mp3",
+    "video": "motive-beethoven-symphony-5.mp4",
     "source_page": "https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_symphony_no._5_in_c_minor,_op._67_-_i._allegro_con_brio.ogg",
-    "status": "Full recording; final excerpt pending"
+    "status": "Synchronized score video ready"
   },
   {
     "id": "F-7",
@@ -102,10 +102,10 @@
     "id": "F-12",
     "title": "Chopin: Prelude in D-flat major, Op. 28 No. 15",
     "kind": "sourced",
-    "audio": "assets/f-12.mp3",
-    "video": null,
+    "audio": "assets/ternary-form-chopin.mp3",
+    "video": "ternary-form-chopin.mp4",
     "source_page": "https://commons.wikimedia.org/wiki/File:Prelude_Op._28_no._15.mp3",
-    "status": "Full recording; final excerpt pending"
+    "status": "Synchronized score video ready"
   },
   {
     "id": "F-13",
