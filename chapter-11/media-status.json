@@ -94,9 +94,9 @@
     "title": "Schumann: Of Foreign Lands and Peoples, Op. 15 No. 1",
     "kind": "sourced",
     "audio": "assets/f-11.mp3",
-    "video": null,
+    "video": "rounded-binary-schumann.mp4",
     "source_page": "https://commons.wikimedia.org/wiki/File:Robert_Schumann_-_scenes_from_childhood,_op._15_-_i._of_foreign_lands_and_peoples.ogg",
-    "status": "Full recording; final excerpt pending"
+    "status": "Synchronized score video ready"
   },
   {
     "id": "F-12",
@@ -139,8 +139,8 @@
     "title": "Clementi: Sonatina Op. 36 No. 1, first movement",
     "kind": "sourced",
     "audio": "assets/f-16.mp3",
-    "video": null,
+    "video": "sonata-form-clementi.mp4",
     "source_page": "https://commons.wikimedia.org/wiki/File:Clementi,_Sonatina_N.1_-_1_Mov._Allegro.ogg",
-    "status": "Full recording; final excerpt pending"
+    "status": "Synchronized score video ready"
   }
 ]
