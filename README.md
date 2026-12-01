@@ -48,6 +48,8 @@ Keep descriptive titles and pedagogical annotations, but do not display media as
 - [Chapter 5 · Key Signatures](https://jsep16.github.io/music-theory-textbook/chapter-5/)
 - [Chapter 6 · Triads](https://jsep16.github.io/music-theory-textbook/chapter-6/)
 - [Chapter 7 · Seventh Chords](https://jsep16.github.io/music-theory-textbook/chapter-7/)
+- [Chapter 9 · Roman Numerals](https://jsep16.github.io/music-theory-textbook/chapter-9/)
+- [Chapter 11 · Musical Form (draft)](https://jsep16.github.io/music-theory-textbook/chapter-11/)
 
 ## Ongoing editing and publication
 

@@ -142,5 +142,42 @@
       ["minor", "Practice 3: Roman Numerals in Minor"],
       ["printable", "Printable chapter"]
     ]
+  },
+  {
+    "number": 11,
+    "title": "Musical Form",
+    "page": "chapter-11/index.html",
+    "topics": [
+      ["opening", "Read and listen"],
+      ["repetition", "Repetition, Contrast, and Return"],
+      ["relationships", "Musical Form Is About Relationships"],
+      ["hierarchy", "From small ideas to large structures"],
+      ["motive", "The motive"],
+      ["phrase", "The Musical Phrase"],
+      ["phrase-boundaries", "How Do You Hear a Phrase?"],
+      ["phrase-length", "Phrase Length"],
+      ["period", "Periods"],
+      ["sentence", "Sentences"],
+      ["period-or-sentence", "Period vs. Sentence"],
+      ["sections", "From Phrases to Sections"],
+      ["binary", "Binary Form: AB"],
+      ["rounded-binary", "Rounded Binary Form: A \u2013 B \u2013 A\u2032"],
+      ["ternary", "Ternary Form: ABA"],
+      ["rondo", "Rondo form"],
+      ["variations", "Theme and variations"],
+      ["verse-chorus", "Popular Song Form: Verse and Chorus"],
+      ["sonata", "Sonata form"],
+      ["exposition", "The Exposition"],
+      ["development", "The Development"],
+      ["recapitulation", "The Recapitulation"],
+      ["harmony", "How Harmony Helps Create Form"],
+      ["not-a-formula", "Form Is Not a Formula"],
+      ["analysis", "How to analyze musical form"],
+      ["memory", "Form and Musical Memory"],
+      ["summary", "Summary"],
+      ["practice", "Practice Questions"],
+      ["challenge", "Musical Challenge"],
+      ["printable", "Printable chapter"]
+    ]
   }
 ]

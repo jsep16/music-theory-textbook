@@ -1,0 +1,21 @@
+{
+  "source": "Chapter 11 Musical Form first-draft student edition",
+  "edition_blocks": 151,
+  "tables": 6,
+  "media_slots": 16,
+  "local_audio_players": 12,
+  "source_only_placeholders": [
+    "F-10",
+    "F-13",
+    "F-14",
+    "F-15"
+  ],
+  "original_teaching_recordings": 7,
+  "pending": [
+    "Synchronized period video",
+    "Final repertoire excerpts and timed overlays",
+    "Time-coded verse\u2013chorus map"
+  ],
+  "student_pdf": "assets/chapter-11-print.pdf",
+  "instructor_pdf_included": false
+}

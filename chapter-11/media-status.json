@@ -1,0 +1,130 @@
+[
+  {
+    "id": "F-1",
+    "title": "A short musical phrase",
+    "kind": "original",
+    "audio": "assets/f-1.mp3",
+    "source_page": null,
+    "status": "Ready"
+  },
+  {
+    "id": "F-2",
+    "title": "The same phrase repeated",
+    "kind": "original",
+    "audio": "assets/f-2.mp3",
+    "source_page": null,
+    "status": "Ready"
+  },
+  {
+    "id": "F-3",
+    "title": "A contrasting musical phrase",
+    "kind": "original",
+    "audio": "assets/f-3.mp3",
+    "source_page": null,
+    "status": "Ready"
+  },
+  {
+    "id": "F-4",
+    "title": "Return of the original phrase",
+    "kind": "original",
+    "audio": "assets/f-4.mp3",
+    "source_page": null,
+    "status": "Ready"
+  },
+  {
+    "id": "F-5",
+    "title": "A motive repeated and transformed",
+    "kind": "original",
+    "audio": "assets/f-5.mp3",
+    "source_page": null,
+    "status": "Ready"
+  },
+  {
+    "id": "F-6",
+    "title": "Beethoven: Symphony No. 5, opening",
+    "kind": "sourced",
+    "audio": "assets/f-6.mp3",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_symphony_no._5_in_c_minor,_op._67_-_i._allegro_con_brio.ogg",
+    "status": "Full recording; final excerpt pending"
+  },
+  {
+    "id": "F-7",
+    "title": "Two clearly articulated phrases",
+    "kind": "original",
+    "audio": "assets/f-7.mp3",
+    "source_page": null,
+    "status": "Ready"
+  },
+  {
+    "id": "F-8",
+    "title": "An eight-measure period",
+    "kind": "original",
+    "audio": "assets/f-8.mp3",
+    "source_page": null,
+    "status": "Ready"
+  },
+  {
+    "id": "F-9",
+    "title": "Beethoven: Piano Sonata Op. 2 No. 1, opening",
+    "kind": "sourced",
+    "audio": "assets/f-9.mp3",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Beethoven_piano_sonata_1.ogg",
+    "status": "Full recording; final excerpt pending"
+  },
+  {
+    "id": "F-10",
+    "title": "Bach: Bourr\u00e9e in E minor, BWV 996",
+    "kind": "sourced",
+    "audio": null,
+    "source_page": "https://commons.wikimedia.org/wiki/File:J._S._Bach_-_Bourr%C3%A9e_BWV_996.ogg",
+    "status": "Source link available; embedded audio pending"
+  },
+  {
+    "id": "F-11",
+    "title": "Schumann: Of Foreign Lands and Peoples, Op. 15 No. 1",
+    "kind": "sourced",
+    "audio": "assets/f-11.mp3",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Robert_Schumann_-_scenes_from_childhood,_op._15_-_i._of_foreign_lands_and_peoples.ogg",
+    "status": "Full recording; final excerpt pending"
+  },
+  {
+    "id": "F-12",
+    "title": "Chopin: Prelude in D-flat major, Op. 28 No. 15",
+    "kind": "sourced",
+    "audio": "assets/f-12.mp3",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Prelude_Op._28_no._15.mp3",
+    "status": "Full recording; final excerpt pending"
+  },
+  {
+    "id": "F-13",
+    "title": "Beethoven: F\u00fcr Elise, WoO 59",
+    "kind": "sourced",
+    "audio": null,
+    "source_page": "https://commons.wikimedia.org/wiki/File:FurElise.ogg",
+    "status": "Source link available; embedded audio pending"
+  },
+  {
+    "id": "F-14",
+    "title": "Mozart: Twelve Variations, K. 265",
+    "kind": "sourced",
+    "audio": null,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Mozart_-_12_Variations_K._265_-_Stefano_Ligoratti.mp3",
+    "status": "Source link available; embedded audio pending"
+  },
+  {
+    "id": "F-15",
+    "title": "Josh Woodward: Swansong",
+    "kind": "sourced",
+    "audio": null,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Josh_Woodward_-_Swansong.ogg",
+    "status": "Source link available; embedded audio pending"
+  },
+  {
+    "id": "F-16",
+    "title": "Clementi: Sonatina Op. 36 No. 1, first movement",
+    "kind": "sourced",
+    "audio": "assets/f-16.mp3",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Clementi,_Sonatina_N.1_-_1_Mov._Allegro.ogg",
+    "status": "Full recording; final excerpt pending"
+  }
+]
