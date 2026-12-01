@@ -1,6 +1,6 @@
 'use strict';
 (() => {
-  const players = [...document.querySelectorAll('.listening-card audio')];
+  const players = [...document.querySelectorAll('.listening-card audio, .listening-card video')];
   for (const audio of players) {
     const card = audio.closest('.listening-card');
     card.querySelector('[data-speed]').addEventListener('change', event => {
@@ -19,6 +19,14 @@
       message.setAttribute('role', 'status');
       message.textContent = 'The recording could not load. Try the download or source link.';
       audio.after(message);
+    });
+    card.querySelectorAll('[data-seek]').forEach(button => {
+      button.addEventListener('click', () => {
+        audio.currentTime = Number(button.dataset.seek);
+        audio.play().catch(() => {
+          audio.focus();
+        });
+      });
     });
   }
   const dialog = document.querySelector('#image-dialog');

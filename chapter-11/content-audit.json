@@ -4,17 +4,16 @@
   "tables": 6,
   "media_slots": 16,
   "local_audio_players": 12,
+  "synchronized_score_videos": 2,
   "source_only_placeholders": [
-    "F-10",
-    "F-13",
     "F-14",
     "F-15"
   ],
   "original_teaching_recordings": 7,
   "pending": [
     "Synchronized period video",
-    "Final repertoire excerpts and timed overlays",
-    "Time-coded verse\u2013chorus map"
+    "Remaining repertoire excerpts and timed overlays",
+    "Time-coded verse\u2013chorus map; Swansong deferred"
   ],
   "student_pdf": "assets/chapter-11-print.pdf",
   "instructor_pdf_included": false
