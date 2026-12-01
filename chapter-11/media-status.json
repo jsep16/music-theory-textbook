@@ -75,10 +75,10 @@
     "id": "F-9",
     "title": "Beethoven: Piano Sonata Op. 2 No. 1, opening",
     "kind": "sourced",
-    "audio": "assets/f-9.mp3",
-    "video": null,
+    "audio": "assets/sentence-form-beethoven.mp3",
+    "video": "sentence-form-beethoven.mp4",
     "source_page": "https://commons.wikimedia.org/wiki/File:Beethoven_piano_sonata_1.ogg",
-    "status": "Full recording; final excerpt pending"
+    "status": "Synchronized score video ready"
   },
   {
     "id": "F-10",
@@ -120,10 +120,10 @@
     "id": "F-14",
     "title": "Mozart: Twelve Variations, K. 265",
     "kind": "sourced",
-    "audio": null,
-    "video": null,
+    "audio": "assets/theme-variations-mozart.mp3",
+    "video": "theme-variations-mozart.mp4",
     "source_page": "https://commons.wikimedia.org/wiki/File:Mozart_-_12_Variations_K._265_-_Stefano_Ligoratti.mp3",
-    "status": "Source link available; embedded audio pending"
+    "status": "Synchronized score video ready"
   },
   {
     "id": "F-15",

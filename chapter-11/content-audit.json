@@ -3,10 +3,9 @@
   "edition_blocks": 151,
   "tables": 6,
   "media_slots": 16,
-  "local_audio_players": 10,
-  "synchronized_score_videos": 4,
+  "local_audio_players": 9,
+  "synchronized_score_videos": 6,
   "source_only_placeholders": [
-    "F-14",
     "F-15"
   ],
   "original_teaching_recordings": 7,
