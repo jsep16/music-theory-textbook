@@ -5,5 +5,8 @@ Recording status: https://creativecommons.org/publicdomain/mark/1.0/
 Score: First-violin study typesetting prepared for this chapter; pitches and rhythms checked against the public-domain Breitkopf & Härtel orchestral part, plate Orch.B. 102 (via IMSLP).
 Reference score: https://imslp.org/wiki/Symphony_No.40_(Mozart,_Wolfgang_Amadeus)
 Internal note-data reference: PDMX MusicXML via https://scorebase.org/scores/207890 (not distributed).
-Changes: Complete first-movement recording retained. New readable first-violin study score and synchronized form labels added. The recording omits the written exposition repeat.
+Changes: Complete first-movement recording retained. New readable first-violin study score and synchronized theme, key-area, sequence, fragmentation, and retransition labels added. The recording omits the written exposition repeat.
 Teaching score and video: James Sepulvado, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Analysis: Thematic and harmonic listening labels prepared from the score; key landmarks are selective, not an exhaustive harmonic analysis.
+Further reading: https://www.abc.net.au/listen/classic/read-and-watch/music-reads/mozart-symphony-no-40-sonata-form/10160386
+Development techniques: https://www.sfcm.edu/study/majors/academics/music-theory-and-musicianship/sfcm-theory/online-materials/analysis-lectures/sonata-form-development
