@@ -1,0 +1,4 @@
+Original composition, notation, and synchronization prepared for James Sepulvado’s music theory textbook.
+Computer-generated piano-style performance using additive synthesis; no third-party recording or samples.
+Complete original recording retained, including both passes and the inter-pass pause.
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/

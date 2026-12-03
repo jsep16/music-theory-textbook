@@ -2,3 +2,9 @@
 @media(max-width:760px){.listening-card{padding:18px 14px}.listening-card h3{font-size:19px}.form-strip{gap:7px}.form-strip li{padding:14px 8px;flex-basis:85px}.form-strip strong{font-size:17px}.player-options{gap:14px}.media-placeholder{padding:14px}.period-score{padding:4px}.period-score .zoom-label{position:static;display:block;width:max-content;margin-top:8px}.listening-card table{font-size:14px}.listening-card td,.listening-card th{font-size:14px}}
 @media print{.listening-card audio,.player-options{display:none}.listening-card{background:white;break-inside:avoid;padding:15px}.media-placeholder{background:white}.draft-note{color:black}.form-strip{break-inside:avoid}}
 .form-video{margin:22px 0 18px}.form-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#143d3a;border-radius:4px}.form-video figcaption{font:14px/1.65 system-ui,sans-serif;margin-top:12px;color:var(--muted)}.video-chapters{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.video-chapters button{padding:9px 12px;min-height:44px;font:600 14px/1.4 system-ui,sans-serif;background:white;color:var(--green);border:1px solid #a0b4a9;border-radius:4px}.video-chapters button:hover{background:#e4eee7}.video-chapters button:focus-visible{outline-offset:2px}@media print{.form-video,.video-chapters{display:none}}
+.practice-materials { margin: 1.25rem 0 2.5rem; }
+.practice-audio h4 { margin: 0 0 .85rem; font-size: 1.1rem; }
+.practice-guide { margin: 1rem 0 1.6rem; padding: 1rem 1.2rem; border: 1px solid #cbdad4; border-radius: 12px; background: #f2f7f3; }
+.practice-guide > summary { color: #216b60; font-weight: 700; cursor: pointer; }
+.practice-guide[open] > summary { margin-bottom: 1rem; }
+.practice-guide .listening-card { margin-bottom: 0; }
