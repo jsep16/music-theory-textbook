@@ -1,0 +1,27 @@
+{
+  "source": "Approved Chapter 12 Figured Bass student PDF",
+  "practice_counts": {
+    "triads": 6,
+    "sevenths": 4,
+    "c_major": 7,
+    "g_major": 7,
+    "bass_root": 6,
+    "symbols": 7
+  },
+  "missing_media": [],
+  "instructor_pdf_included": false,
+  "student_pdf": "assets/chapter-12-print.pdf",
+  "student_pdf_sha256": "62aedb49c0dc5d12598fba53153dcae59bb5374874689c57c176e68a65f808fb",
+  "lesson_figures": 17,
+  "history_photo_credit": {
+    "title": "Harpsichord",
+    "maker": "Andreas Ruckers (I)",
+    "date": "1627",
+    "collection": "Rijksmuseum; on loan from the Gemeentemuseum Den Haag",
+    "object_number": "BK-2016-98-2",
+    "source": "https://id.rijksmuseum.nl/200367294",
+    "image": "https://iiif.micr.io/FSZnF/full/%5E1800,/0/default.webp",
+    "rights": "Public Domain Mark 1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+  }
+}

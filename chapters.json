@@ -180,5 +180,48 @@
       ["challenge", "Musical Challenge"],
       ["printable", "Printable chapter"]
     ]
+  },
+  {
+    "number": 12,
+    "title": "Figured Bass",
+    "page": "chapter-12/index.html",
+    "topics": [
+      ["opening", "Read and learn"],
+      ["bass-is-not-the-same-thing-as-root", "Bass Is Not the Same Thing as Root"],
+      ["the-core-principle", "The Core Principle"],
+      ["figured-bass-is-an-abbreviation-system", "Figured Bass Is an Abbreviation System"],
+      ["triads-in-figured-bass", "Triads in Figured Bass"],
+      ["root-position-triads", "Root Position Triads"],
+      ["first-inversion-triads", "First Inversion Triads"],
+      ["second-inversion-triads", "Second Inversion Triads"],
+      ["roman-numerals-and-figured-bass-numbers", "Roman Numerals and Figured Bass Numbers"],
+      ["seventh-chords-in-figured-bass", "Seventh Chords in Figured Bass"],
+      ["root-position-seventh-chords", "Root Position Seventh Chords"],
+      ["first-inversion-seventh-chords", "First Inversion Seventh Chords"],
+      ["second-inversion-seventh-chords", "Second Inversion Seventh Chords"],
+      ["third-inversion-seventh-chords", "Third Inversion Seventh Chords"],
+      ["what-figures-do-not-tell-you", "What Figures Do Not Tell You"],
+      ["accidentals-in-figured-bass", "Accidentals in Figured Bass"],
+      ["figured-bass-summary", "Figured Bass Summary"],
+      ["decoding-figured-bass", "Decoding Figured Bass"],
+      ["example-decoding-in-c-major", "Example Decoding in C Major"],
+      ["example-decoding-a-dominant-seventh-in-c-major", "Example Decoding a Dominant Seventh in C Major"],
+      ["working-backward-from-inversion", "Working Backward from Inversion"],
+      ["a-brief-historical-note", "A Brief Historical Note"],
+      ["why-this-matters-for-voice-leading", "Why This Matters for Voice Leading"],
+      ["cadential-six-four-preview", "Cadential Six Four Preview"],
+      ["non-chord-tone-preview", "Non Chord Tone Preview"],
+      ["common-mistakes", "Common Mistakes"],
+      ["summary", "Summary"],
+      ["practice", "Practice Questions"],
+      ["triads", "Practice 1 Triad Figures"],
+      ["sevenths", "Practice 2 Seventh Chord Figures"],
+      ["c_major", "Practice 3 Decode in C Major"],
+      ["g_major", "Practice 4 Decode in G Major"],
+      ["bass_root", "Practice 5 Bass or Root"],
+      ["symbols", "Practice 6 Explain the Symbol"],
+      ["musical-challenge", "Musical Challenge"],
+      ["printable", "Printable chapter"]
+    ]
   }
 ]

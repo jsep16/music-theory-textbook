@@ -1,0 +1,3 @@
+# Chapter 12 · Figured Bass
+
+Approved lesson prose and student PDF retained. Original notation, inversion tables, and the Rijksmuseum public-domain Ruckers harpsichord photograph appear beside the corresponding text. All six practice sets include 37 checked items. Construction uses a fixed bass, editable upper-note menus, staff taps, and keyboard arrows; checking accepts octave variants above the bass while requiring exact spelling. Roman numerals preserve case and accept standard or expanded figures. Blank and invalid inputs are rejected; attempted items can reveal a worked answer. Open questions have sample explanations and no ungraded text boxes. Responses stay in memory until reload; no submission, storage, tracking, or instructor PDF.
