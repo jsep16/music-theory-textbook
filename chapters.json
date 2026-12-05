@@ -50,6 +50,29 @@
     ]
   },
   {
+    "number": 4,
+    "title": "Scales",
+    "page": "chapter-4/index.html",
+    "topics": [
+      ["opening", "Read and listen"],
+      ["major-scales", "Major Scales"],
+      ["solfege", "Solf\u00e8ge and hand signs"],
+      ["singing", "Practice singing the major scale"],
+      ["minor-scales", "Minor Scales"],
+      ["harmonic-minor", "Harmonic Minor"],
+      ["melodic-minor", "Melodic Minor"],
+      ["minor-system", "A Better Way to Think About Minor"],
+      ["musical-gravity", "Musical Gravity"],
+      ["modes", "Modes"],
+      ["mode-colors", "Why Modes Sound Different"],
+      ["practice", "Practice Questions"],
+      ["identify", "Identify the scale"],
+      ["write", "Write the scale"],
+      ["practice-online", "Practice online"],
+      ["printable", "Printable chapter"]
+    ]
+  },
+  {
     "number": 5,
     "title": "Key Signatures",
     "page": "chapter-5/index.html",

@@ -1,0 +1,15 @@
+{
+  "student_pdf_sha256": "995ae9ed0d1fc859aeacff526db321ef2538fd15476ba41f87ab4afa56b14bb4",
+  "audio_files": 7,
+  "audio_players": 8,
+  "lesson_figures": 14,
+  "tables": 4,
+  "practice_questions": 20,
+  "inline_questions": 3,
+  "missing_media": [
+    46,
+    47
+  ],
+  "unmatched_assets": [],
+  "instructor_pdf_included": false
+}
