@@ -1,0 +1,11 @@
+{
+  "student_pdf_sha256": "06281fd503eb5896a5fd2b2096d47ceb85c6d4eebeafab3a7bab628494eff0a0",
+  "student_pdf": "assets/chapter-13-print.pdf",
+  "audio_files": 12,
+  "practice_questions": 7,
+  "lesson_figures": 19,
+  "tables": 9,
+  "missing_media": [],
+  "instructor_pdf_included": false,
+  "practice_key": "Written studies in C major; the two supplied suspension-listening comparisons are in C minor."
+}

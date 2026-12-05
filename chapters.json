@@ -243,5 +243,32 @@
       ["musical-challenge", "Musical Challenge"],
       ["printable", "Printable chapter"]
     ]
+  },
+  {
+    "number": 13,
+    "title": "Non-Chord Tones",
+    "page": "chapter-13/index.html",
+    "topics": [
+      ["opening", "Read and listen"],
+      ["chord-tones-and-non-chord-tones", "Chord Tones and Non-Chord Tones"],
+      ["accented-and-unaccented-non-chord-tones", "Accented and Unaccented Non-Chord Tones"],
+      ["passing-tone", "Passing Tone"],
+      ["neighbor-tone", "Neighbor Tone"],
+      ["neighbor-group", "Neighbor Group"],
+      ["escape-tone", "Escape Tone"],
+      ["appoggiatura", "Appoggiatura"],
+      ["suspension", "Suspension"],
+      ["hearing-a-suspension-first-version", "Hearing a Suspension: First Version"],
+      ["hearing-a-suspension-delayed-version", "Hearing a Suspension: Delayed Version"],
+      ["anticipation", "Anticipation"],
+      ["pedal-point", "Pedal Point"],
+      ["summary-and-analysis-process", "Summary and Analysis Process"],
+      ["worked-examples-melodic-motion", "Worked Examples: Melodic Motion"],
+      ["worked-examples-harmony-and-timing", "Worked Examples: Harmony and Timing"],
+      ["musical-gravity-voice-leading-and-microanalysis", "Musical Gravity, Voice Leading, and Microanalysis"],
+      ["practice", "Practice Questions"],
+      ["musical-challenge", "Musical Challenge"],
+      ["printable", "Printable chapter"]
+    ]
   }
 ]
