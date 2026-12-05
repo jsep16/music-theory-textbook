@@ -71,7 +71,7 @@
     204,
     208
   ],
-  "audio": "assets/chorale.mp3",
+  "audio": "assets/chorale.mp3?v=839d1cf3bae7",
   "instructor_answers_included": false,
   "interactive_practice": {
     "note_identification": 64,
@@ -82,5 +82,7 @@
     "freehand_tracing_guides": 4,
     "auto_grade_drawing": false,
     "responses_persist_after_reload": false
-  }
+  },
+  "audio_source_url": "https://www.dropbox.com/scl/fi/ls1ubhh95qv3ztmnispp0/1.wav?rlkey=1vxfwew752v9n3l6p4vadek0z&st=o5km8atz&dl=0",
+  "audio_sha256": "839d1cf3bae70671a9074911558b5a9badcdbda4dad9a6c3fbe36e956e2f3992"
 }

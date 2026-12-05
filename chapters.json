@@ -1,5 +1,25 @@
 [
   {
+    "number": 1,
+    "title": "Learning How Musicians Think",
+    "page": "chapter-1/index.html",
+    "topics": [
+      ["opening", "Read and listen"],
+      ["dimensions", "Six Dimensions of Music"],
+      ["melody", "Melody"],
+      ["contour", "Melodic Contour"],
+      ["harmony", "Harmony"],
+      ["rhythm", "Rhythm"],
+      ["timbre", "Timbre"],
+      ["timbre-comparison", "Comparing Tone Colors"],
+      ["texture", "Texture"],
+      ["form", "Form"],
+      ["reflection", "Putting the Dimensions Together"],
+      ["practice", "Practice Questions"],
+      ["printable", "Printable chapter"]
+    ]
+  },
+  {
     "number": 2,
     "title": "Notation",
     "page": "index.html",

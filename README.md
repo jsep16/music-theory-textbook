@@ -43,6 +43,7 @@ Keep descriptive titles and pedagogical annotations, but do not display media as
 
 ## Chapters
 
+- [Chapter 1 · Learning How Musicians Think](https://jsep16.github.io/music-theory-textbook/chapter-1/)
 - [Chapter 2 · Notation](https://jsep16.github.io/music-theory-textbook/)
 - [Chapter 3 · Intervals](https://jsep16.github.io/music-theory-textbook/chapter-3/)
 - [Chapter 5 · Key Signatures](https://jsep16.github.io/music-theory-textbook/chapter-5/)
@@ -50,6 +51,9 @@ Keep descriptive titles and pedagogical annotations, but do not display media as
 - [Chapter 7 · Seventh Chords](https://jsep16.github.io/music-theory-textbook/chapter-7/)
 - [Chapter 9 · Roman Numerals](https://jsep16.github.io/music-theory-textbook/chapter-9/)
 - [Chapter 11 · Musical Form (draft)](https://jsep16.github.io/music-theory-textbook/chapter-11/)
+- [Chapter 12 · Figured Bass](https://jsep16.github.io/music-theory-textbook/chapter-12/)
+
+Chapter 1 introduces six musical dimensions through ten listening placements using four recordings, followed by six questions with immediate feedback. Its complete-piece examples and Chapter 2 share `assets/chorale.mp3`, updated from the author's replacement WAV. Their audio URLs include the recording's content hash so previous visits do not keep using a cached export. The updated Bach cadence video is at `assets/bach-cadences.mp4`; the revised Chapter 10 PDF links to this version.
 
 ## Ongoing editing and publication
 

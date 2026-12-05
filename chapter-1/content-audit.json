@@ -1,0 +1,95 @@
+{
+  "title": "Chapter 1: Learning How Musicians Think",
+  "source_file": "Theory Book (8).docx",
+  "audio_placements": 10,
+  "recordings": [
+    {
+      "media": 1,
+      "source_sha256": "261c1343548945976ea6b523d066067ef21f581620c89ffd922638a7bc2c514d",
+      "asset": "assets/chorale.mp3",
+      "sha256": "839d1cf3bae70671a9074911558b5a9badcdbda4dad9a6c3fbe36e956e2f3992",
+      "bytes": 1349215,
+      "url": "https://www.dropbox.com/scl/fi/ls1ubhh95qv3ztmnispp0/1.wav?rlkey=1vxfwew752v9n3l6p4vadek0z&st=o5km8atz&dl=0"
+    },
+    {
+      "media": 2,
+      "source_sha256": "0e8559939b7c8b453230bcb61bb1a2e45353511d0032da9bff8fc55089e87cf7",
+      "asset": "chapter-1/assets/media-2.mp3",
+      "sha256": "2ec46f88a50b3d579ceb85a8b7b227e26018b30538d972c0f7fba21ccbe98153",
+      "bytes": 1240754,
+      "url": "https://www.dropbox.com/scl/fi/ds6g5mq57i32v0pk04abq/2.wav?rlkey=k4qsvf9aj7syo6mhz2luglmxc&st=90yc0cae&dl=0"
+    },
+    {
+      "media": 3,
+      "source_sha256": "2d3794be5018f7262552392b3b1d31136fc13873a2cb40e13e45a3c34ef87b0d",
+      "asset": "chapter-1/assets/media-3.mp3",
+      "sha256": "6fcc1aabad7a42b8d1174b75a78fb0c9edccf76bb0e6527053d78de764f144e4",
+      "bytes": 1221946,
+      "url": "https://www.dropbox.com/scl/fi/jsk6pnyuqe2gk7szkraew/3.wav?rlkey=rnuxdyg4efks05pnr9frpw5bu&st=l46knpel&dl=0"
+    },
+    {
+      "media": 4,
+      "source_sha256": "c17c7ac1cb3d485dfc67fe38aa2278dc7810c0ed1549be1d224e0cb0430e214b",
+      "asset": "chapter-1/assets/media-4.mp3",
+      "sha256": "c17c7ac1cb3d485dfc67fe38aa2278dc7810c0ed1549be1d224e0cb0430e214b",
+      "bytes": 215739,
+      "url": "https://www.dropbox.com/scl/fi/5y00uciyjt6maszgjoe37/4.mp3?rlkey=t5qne7oomfcizqizflvud19lg&st=42bp0uxj&dl=0"
+    }
+  ],
+  "media_5": "Excluded from Chapter 1 per author: belongs to Chapter 2.",
+  "practice_questions": 6,
+  "topics": [
+    [
+      "opening",
+      "Read and listen"
+    ],
+    [
+      "dimensions",
+      "Six Dimensions of Music"
+    ],
+    [
+      "melody",
+      "Melody"
+    ],
+    [
+      "contour",
+      "Melodic Contour"
+    ],
+    [
+      "harmony",
+      "Harmony"
+    ],
+    [
+      "rhythm",
+      "Rhythm"
+    ],
+    [
+      "timbre",
+      "Timbre"
+    ],
+    [
+      "timbre-comparison",
+      "Comparing Tone Colors"
+    ],
+    [
+      "texture",
+      "Texture"
+    ],
+    [
+      "form",
+      "Form"
+    ],
+    [
+      "reflection",
+      "Putting the Dimensions Together"
+    ],
+    [
+      "practice",
+      "Practice Questions"
+    ],
+    [
+      "printable",
+      "Printable chapter"
+    ]
+  ]
+}

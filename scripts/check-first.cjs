@@ -1,0 +1,16 @@
+'use strict';
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),path=require('path'),crypto=require('crypto');
+const root=path.resolve(__dirname,'..'),html=fs.readFileSync(path.join(root,'chapter-1/index.html'),'utf8'),scope={};
+vm.runInNewContext(fs.readFileSync(path.join(root,'chapter-1/practice-data.js'),'utf8'),scope);
+const questions=scope.DIMENSION_PRACTICE,expected=['Melody','Harmony','Rhythm','Timbre','Texture','Form'];
+assert.equal(questions.length,6);questions.forEach((q,i)=>{assert.equal(q.answer,expected[i]);assert(q.why.startsWith(expected[i]+' '),'Feedback must explain the expected dimension.');});
+assert.equal((html.match(/<audio\b/g)||[]).length,10);assert.equal((html.match(/data-media="1"/g)||[]).length,7);
+assert.equal((html.match(/class="dimension-question"/g)||[]).length,6);assert(!html.includes('<textarea'));assert(!/Scan the code/.test(html));
+assert(html.includes('Download printable chapter'));assert(html.includes('How does a composer create the mood we hear?'));
+assert(html.includes('href="../book-navigation.css?v=20261122"'),'Shared navigation styling must be present.');
+const chapter2=fs.readFileSync(path.join(root,'index.html'),'utf8'),hash=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/chorale.mp3'))).digest('hex').slice(0,12);
+assert(html.includes('../assets/chorale.mp3?v='+hash));assert(chapter2.includes('assets/chorale.mp3?v='+hash));assert(!chapter2.includes('src="assets/chorale.mp3"'));
+assert(fs.readFileSync(path.join(root,'chapter-1/assets/chapter-1-print.pdf')).subarray(0,5).toString()==='%PDF-');
+for(const n of [2,3,4])assert(fs.statSync(path.join(root,`chapter-1/assets/media-${n}.mp3`)).size>100000);
+assert(fs.statSync(path.join(root,'assets/bach-cadences.mp4')).size>1000000);
+console.log('PASS: Chapter 1 lesson structure, six independently specified dimensions, 10 audio placements, seven references to shared Media 1, refreshed Chapter 2 audio URL, recordings, and student PDF.');
