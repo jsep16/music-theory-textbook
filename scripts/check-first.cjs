@@ -10,6 +10,8 @@ assert(html.includes('Download printable chapter'));assert(html.includes('How do
 assert(html.includes('href="../book-navigation.css?v=20261122"'),'Shared navigation styling must be present.');
 const chapter2=fs.readFileSync(path.join(root,'index.html'),'utf8'),hash=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/chorale.mp3'))).digest('hex').slice(0,12);
 assert(html.includes('../assets/chorale.mp3?v='+hash));assert(chapter2.includes('assets/chorale.mp3?v='+hash));assert(!chapter2.includes('src="assets/chorale.mp3"'));
+const pdfHash=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/chapter-2-print.pdf'))).digest('hex').slice(0,12);
+assert(chapter2.includes('assets/chapter-2-print.pdf?v='+pdfHash),'Chapter 2 downloads must request the updated PDF.');
 assert(fs.readFileSync(path.join(root,'chapter-1/assets/chapter-1-print.pdf')).subarray(0,5).toString()==='%PDF-');
 for(const n of [2,3,4])assert(fs.statSync(path.join(root,`chapter-1/assets/media-${n}.mp3`)).size>100000);
 assert(fs.statSync(path.join(root,'assets/bach-cadences.mp4')).size>1000000);
