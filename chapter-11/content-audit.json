@@ -1,5 +1,5 @@
 {
-  "source": "Chapter 11 Musical Form first-draft student edition",
+  "source": "Current digital lesson and updated student print edition",
   "edition_blocks": 151,
   "tables": 6,
   "media_slots": 17,
@@ -11,5 +11,8 @@
   "practice_score_guides": 11,
   "pending": [],
   "student_pdf": "assets/chapter-11-print.pdf",
-  "instructor_pdf_included": false
+  "instructor_pdf_included": false,
+  "student_pdf_sha256": "818a84e114b561a7a97d93ffe1e38efe3da23620c6be6c703d5c9ba631e02e16",
+  "student_pdf_pages": 28,
+  "student_pdf_listening_cards": 29
 }
