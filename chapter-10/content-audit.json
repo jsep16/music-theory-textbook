@@ -1,0 +1,22 @@
+{
+  "student_pdf_sha256": "9e5fec7c8f1be479ab930f5e24e98a6e9af7796c67bb41e8f9ab6bef617aeea8",
+  "audio_placements": 17,
+  "audio_players": 23,
+  "videos": 2,
+  "tables": 4,
+  "progression_questions": 12,
+  "cadence_questions": 7,
+  "aural_questions": 6,
+  "missing_media": [],
+  "reuse": {
+    "RN-5": "RN-4"
+  },
+  "assembled": {
+    "RN-8": [
+      "RN-4",
+      "RN-7"
+    ],
+    "RN-9": "First passage of RN-10"
+  },
+  "instructor_pdf_included": false
+}
