@@ -340,5 +340,73 @@
       ["musical-challenge", "Musical Challenge"],
       ["printable", "Printable chapter"]
     ]
+  },
+  {
+    "number": 15,
+    "title": "Voice Leading I: Clear and Singable Lines",
+    "page": "chapter-15/index.html",
+    "topics": [
+      ["opening", "Read and listen"],
+      ["hear-the-difference", "Hear the Difference"],
+      ["why-four-voices", "Why Four Voices?"],
+      ["how-voices-move-in-relation-to-each-other", "How Voices Move in Relation to Each Other"],
+      ["the-basic-satb-texture", "The Basic SATB Texture"],
+      ["voice-overlap", "Voice Overlap"],
+      ["spacing", "Spacing"],
+      ["open-and-close-position", "Open and Close Position"],
+      ["doubling", "Doubling"],
+      ["why-the-bass-is-special", "Why the Bass Is Special"],
+      ["the-two-main-dangers", "The Two Main Dangers"],
+      ["parallel-fifths-and-octaves", "Parallel Fifths and Octaves"],
+      ["singability", "Singability"],
+      ["summary", "Summary"],
+      ["musical-challenge", "Musical Challenge"],
+      ["printable", "Printable chapter"]
+    ]
+  },
+  {
+    "number": 16,
+    "title": "Voice Leading II: The Root Movement Method",
+    "page": "chapter-16/index.html",
+    "topics": [
+      ["opening", "Read and listen"],
+      ["a-method-for-making-musical-choices", "A Method for Making Musical Choices"],
+      ["root-movement", "Root Movement"],
+      ["unchanged-roots-keep-it-simple", "Unchanged Roots: Keep It Simple"],
+      ["root-movement-by-second", "Root Movement by Second"],
+      ["root-movement-by-third", "Root Movement by Third"],
+      ["root-movement-by-fourth", "Root Movement by Fourth"],
+      ["the-method-in-one-place", "The Method in One Place"],
+      ["why-the-method-works", "Why the Method Works"],
+      ["when-the-method-needs-adjustment", "When the Method Needs Adjustment"],
+      ["worked-example-1-root-movement-by-second", "Worked Example 1: Root Movement by Second"],
+      ["worked-example-2-root-movement-by-third", "Worked Example 2: Root Movement by Third"],
+      ["worked-example-3-root-movement-by-fourth-or-fifth", "Worked Example 3: Root Movement by Fourth or Fifth"],
+      ["root-movement-and-musical-gravity", "Root Movement and Musical Gravity"],
+      ["practice-method", "Practice Method"],
+      ["summary", "Summary"],
+      ["musical-challenge", "Musical Challenge"],
+      ["printable", "Printable chapter"]
+    ]
+  },
+  {
+    "number": 17,
+    "title": "Voice Leading III: Figured Bass and Tendency Tones",
+    "page": "chapter-17/index.html",
+    "topics": [
+      ["opening", "Read and listen"],
+      ["from-symbols-to-sound", "From Symbols to Sound"],
+      ["what-is-figured-bass", "What Is Figured Bass?"],
+      ["roman-numerals-figured-bass-and-chord-symbols", "Roman Numerals, Figured Bass, and Chord Symbols"],
+      ["step-1-realize-the-figured-bass", "Step 1: Realize the Figured Bass"],
+      ["step-2-determine-the-root-movement", "Step 2: Determine the Root Movement"],
+      ["step-3-connect-the-voices", "Step 3: Connect the Voices"],
+      ["step-4-check-the-details", "Step 4: Check the Details"],
+      ["voice-leading-is-more-than-rule-compliance", "Voice Leading Is More Than Rule Compliance"],
+      ["the-full-workflow", "The Full Workflow"],
+      ["summary", "Summary"],
+      ["musical-challenge", "Musical Challenge"],
+      ["printable", "Printable chapter"]
+    ]
   }
 ]

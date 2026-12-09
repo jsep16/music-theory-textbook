@@ -1,0 +1,31 @@
+{
+  "chapter": 15,
+  "title": "Voice Leading I: Clear and Singable Lines",
+  "pdf_sha256": "0298d79de47223d43fe672f81c1995eee32ed981e4dac51d0d3669015a6ce205",
+  "pages": 13,
+  "audio": [
+    "vl-1",
+    "vl-2",
+    "vl-17a",
+    "vl-17b",
+    "vl-17e",
+    "vl-17d",
+    "vl-17c",
+    "vl-4a",
+    "vl-4b",
+    "vl-5a",
+    "vl-5b",
+    "vl-6a",
+    "vl-6b",
+    "vl-3"
+  ],
+  "audio_count": 14,
+  "figures": 16,
+  "missing_media": [],
+  "source_coverage_complete": true,
+  "files_with_extra_halves": [],
+  "motion_start": [
+    "C4",
+    "G4"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "chapter": 16,
+  "title": "Voice Leading II: The Root Movement Method",
+  "pdf_sha256": "343efecd0581ba6cd0821568ecbc4650fe96ec9ea13167901c5562dfd43bd9a4",
+  "pages": 10,
+  "audio": [
+    "vl-7",
+    "vl-8",
+    "vl-9",
+    "vl-10a",
+    "vl-10b",
+    "vl-11"
+  ],
+  "audio_count": 6,
+  "figures": 7,
+  "missing_media": [],
+  "source_coverage_complete": true,
+  "files_with_extra_halves": [
+    "vl-10b"
+  ],
+  "motion_start": null
+}
