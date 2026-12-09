@@ -360,7 +360,7 @@
       ["parallel-fifths-and-octaves", "Parallel Fifths and Octaves"],
       ["singability", "Singability"],
       ["summary", "Summary"],
-      ["musical-challenge", "Musical Challenge"],
+      ["musical-challenge", "Practice Questions"],
       ["printable", "Printable chapter"]
     ]
   },
@@ -386,6 +386,7 @@
       ["practice-method", "Practice Method"],
       ["summary", "Summary"],
       ["musical-challenge", "Musical Challenge"],
+      ["practice-questions", "Practice Questions"],
       ["printable", "Printable chapter"]
     ]
   },
@@ -405,7 +406,9 @@
       ["voice-leading-is-more-than-rule-compliance", "Voice Leading Is More Than Rule Compliance"],
       ["the-full-workflow", "The Full Workflow"],
       ["summary", "Summary"],
-      ["musical-challenge", "Musical Challenge"],
+      ["musical-challenge", "Practice Questions"],
+      ["three-more-voice-leading-problems", "Three More Voice-Leading Problems"],
+      ["bach-study", "Voice Leading in the Familiar Bach Chorale"],
       ["printable", "Printable chapter"]
     ]
   }
