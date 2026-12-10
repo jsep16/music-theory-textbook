@@ -1,8 +1,8 @@
 {
   "chapter": 17,
   "title": "Voice Leading III: Figured Bass and Tendency Tones",
-  "pdf_sha256": "385a297dbab821f27d4b5266057536f944fb89ecfc34e729145e05d875c82976",
-  "pages": 18,
+  "pdf_sha256": "5448f5fa6e0087f2426f76f103baac002488a53a1a43c97bd3fcbf315e5e653e",
+  "pages": 21,
   "audio": [
     "vl-12",
     "vl-14a",
@@ -14,7 +14,7 @@
     "vl-16"
   ],
   "audio_count": 8,
-  "figures": 16,
+  "figures": 18,
   "missing_media": [],
   "source_coverage_complete": true,
   "files_with_extra_halves": [

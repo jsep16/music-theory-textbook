@@ -1,3 +1,27 @@
 .vl-set{margin:2rem 0}.vl-question{padding:1.2rem;margin:1.3rem 0;background:#fff;border:1px solid #cbd6cf;border-radius:10px}.vl-question h3{font-size:1.1rem;line-height:1.5;margin-top:0}.vl-answer{display:grid;gap:.8rem;grid-template-columns:repeat(4,minmax(0,1fr))}.vl-answer label,.workflow-fields label{display:flex;flex-direction:column;gap:.35rem;font-size:.95rem}.vl-question select,.vl-question input,#voice-workflow input,#voice-workflow select{font:inherit;min-height:44px;padding:.4rem .55rem;border:1px solid #62726c;border-radius:5px;background:white;color:#202b2b;max-width:100%;width:100%;box-sizing:border-box}.vl-choice{max-width:100%}.question-feedback,.stage-feedback{font-size:.98rem;line-height:1.6}.question-feedback:empty,.stage-feedback:empty{display:none}.question-solution{background:#edf5f7;padding:1rem;border-radius:6px;font-size:1rem}.vl-question.correct{border-color:#267452}.vl-question.incorrect,[aria-invalid="true"]{border-color:#a7572a!important}.answer-preview svg,.workflow-preview svg{display:block;width:100%;height:auto}.answer-preview:empty{display:none}.vl-question .practice-actions{margin-top:.6rem}#voice-workflow fieldset{min-width:0;border:1px solid #cbd6cf;border-radius:10px;margin:1.4rem 0;padding:1.2rem}#voice-workflow legend{font-weight:bold;color:#143d3a;font-size:1.2rem;padding:0 .4rem}#voice-workflow fieldset:disabled{opacity:.65}#voice-workflow .table-scroll{margin:.8rem 0}#voice-workflow table{min-width:580px}#voice-workflow th,#voice-workflow td{padding:.6rem;font-size:.93rem}#voice-workflow input{min-width:75px}#voice-workflow [data-realize-bar] input{min-width:130px}.stage-feedback{background:#edf5f7;padding:.8rem;border-radius:5px}.check-problem{color:#854315}.check-pass{color:#215d42}.voice-model,.preparation-answer{border:1px solid #cbd6cf;border-radius:10px;margin:1.5rem 0;padding:1rem}.voice-model summary,.preparation-answer summary{font-size:1.05rem;cursor:pointer;font-weight:bold;color:#143d3a}.teacher-note{border-left:4px solid #216b9c;background:#edf5f7;padding:1rem}.bach-video{width:100%;height:auto;background:#fff;border-radius:8px}button:disabled{cursor:not-allowed;opacity:.65}.set-feedback{font-size:1rem}.vl-question .notation{margin:.7rem 0}@media(max-width:700px){.vl-answer{grid-template-columns:repeat(2,minmax(0,1fr))}.vl-question,#voice-workflow fieldset{padding:1rem}.vl-question h3{font-size:1.02rem}.practice-actions button{flex:1 1 160px}.preparation-answer{padding:.8rem}}@media print{.vl-question,.teacher-note{break-inside:avoid}.question-solution[hidden]{display:none}#voice-workflow fieldset:disabled{opacity:1}}
 
 @media(max-width:700px){html{overflow-x:clip}main{min-width:0;overflow-x:clip}}
+
+/* Each workflow step carries its own score beside the answer fields. */
+#voice-workflow .workflow-workspace{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(240px,1fr);gap:1.25rem;align-items:start}
+#voice-workflow .workflow-reference{position:sticky;top:calc(var(--header) + 16px);align-self:start;background:#fff;border:1px solid #dce3dc;border-radius:8px;padding:.65rem;z-index:2;min-width:0}
+#voice-workflow h4{font:650 1rem/1.45 system-ui,sans-serif;color:#143d3a;margin:0 0 .65rem}
+#voice-workflow .workflow-reference svg{display:block;width:100%;height:auto;font-family:Georgia,serif}
+#voice-workflow .workflow-reference .notation{margin:0}
+#voice-workflow .workflow-reference .reference-caption{font:.78rem/1.5 system-ui,sans-serif;color:#62726c;margin:.5rem 0 0}
+#voice-workflow .workflow-controls{min-width:0;font-size:1rem;line-height:1.6}
+#voice-workflow .workflow-controls>label,#voice-workflow .workflow-chord label{display:grid;gap:.35rem}
+#voice-workflow .workflow-chord{display:block;padding:.85rem;margin:0 0 1rem;border:1px solid #dce3dc;background:#f8faf7;border-radius:7px}
+#voice-workflow .workflow-chord label+label{margin-top:.65rem}
+#voice-workflow .workflow-chord p{margin:0 0 .6rem;font-size:.9rem}
+#voice-workflow .workflow-pitches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}
+#voice-workflow .workflow-pitches label{font-size:.8rem}
+#voice-workflow .workflow-pitches label+label{margin-top:0}
+#voice-workflow .workflow-pitches input{min-width:0;padding:.4rem}
+#voice-workflow .workflow-controls>label{margin-bottom:1rem}
+#voice-workflow .fixed-first-chord{padding:.75rem;background:#edf5f7;border-radius:6px}
+.further-problem{margin:2rem 0 3rem}.further-problem>.notation{margin:.6rem 0 1rem}
+@media(max-width:1050px) and (min-width:761px){#voice-workflow .workflow-workspace{grid-template-columns:minmax(0,1fr)}#voice-workflow .workflow-reference{max-width:620px;width:100%}#voice-workflow .workflow-controls{display:block}#voice-workflow .workflow-reference .reference-caption{display:none}}
+@media(max-width:760px){#voice-workflow .workflow-workspace{display:block}#voice-workflow .workflow-reference{top:calc(var(--header) + 4px);padding:.4rem;margin-bottom:1rem;box-shadow:0 4px 10px #143d3a14}#voice-workflow .workflow-reference h4{font-size:.8rem;margin:0 0 .2rem}#voice-workflow .workflow-reference .reference-caption{display:none}#voice-workflow fieldset{padding:.65rem}#voice-workflow .workflow-reference svg{max-height:31dvh}#voice-workflow .workflow-chord{padding:.75rem}#voice-workflow .workflow-pitches label{font-size:.87rem}}
+@media print{#voice-workflow .workflow-reference{position:static;box-shadow:none}#voice-workflow .workflow-workspace{display:block}.further-problem{break-inside:avoid}}
+#voice-workflow .score-root,#voice-workflow .score-movement{font-size:20px}
