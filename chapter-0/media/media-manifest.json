@@ -8,7 +8,8 @@
     "credit": "National Park Service, Yosemite National Park. Public-domain U.S. Government recording.",
     "source": "https://www.nps.gov/subjects/sound/sounds-hermit-thrush.htm",
     "page_url": "https://jsep16.github.io/music-theory-textbook/chapter-0/media/#hermit-thrush",
-    "qr_url": "https://jsep16.github.io/music-theory-textbook/chapter-0/media/#hermit-thrush"
+    "qr_url": "https://jsep16.github.io/music-theory-textbook/chapter-0/media/#hermit-thrush",
+    "delivery": "hosted_audio"
   },
   {
     "id": "single-tone",
@@ -19,7 +20,8 @@
     "credit": "Original additive-synthesis example created for this chapter.",
     "source": null,
     "page_url": "https://jsep16.github.io/music-theory-textbook/chapter-0/media/#single-tone",
-    "qr_url": "https://jsep16.github.io/music-theory-textbook/chapter-0/media/#single-tone"
+    "qr_url": "https://jsep16.github.io/music-theory-textbook/chapter-0/media/#single-tone",
+    "delivery": "hosted_audio"
   },
   {
     "id": "bernstein",
@@ -27,10 +29,11 @@
     "kind": "youtube",
     "youtube": "9HjEAtJXssc",
     "description": "An official excerpt from Musical Phonology, one of Bernstein’s Harvard lectures. He connects the harmonic series with his interpretation of tonal music. This excerpt is a companion explanation, rather than a filmed version of the silently held-key experiment above.",
-    "credit": "Leonard Bernstein, The Unanswered Question. Originally produced by Amberson Video with WGBH-TV, 1973; © 1992 Video Music Education, Inc. Linked and embedded from the official Leonard Bernstein channel.",
+    "credit": "Leonard Bernstein, The Unanswered Question. Originally produced by Amberson Video with WGBH-TV, 1973; © 1992 Video Music Education, Inc. Linked from the official Leonard Bernstein channel.",
     "source": "https://www.youtube.com/watch?v=9HjEAtJXssc",
     "page_url": "https://jsep16.github.io/music-theory-textbook/chapter-0/media/#bernstein",
-    "qr_url": "https://www.youtube.com/watch?v=9HjEAtJXssc"
+    "qr_url": "https://www.youtube.com/watch?v=9HjEAtJXssc",
+    "delivery": "external_link"
   },
   {
     "id": "mcferrin",
@@ -41,7 +44,8 @@
     "credit": "World Science Festival, Notes & Neurons: In Search of the Common Chorus, 2009. Official YouTube upload.",
     "source": "https://www.youtube.com/watch?v=ne6tB2KiZuk",
     "page_url": "https://jsep16.github.io/music-theory-textbook/chapter-0/media/#mcferrin",
-    "qr_url": "https://www.youtube.com/watch?v=ne6tB2KiZuk"
+    "qr_url": "https://www.youtube.com/watch?v=ne6tB2KiZuk",
+    "delivery": "youtube_embed"
   },
   {
     "id": "missing-fundamental",
@@ -52,6 +56,7 @@
     "credit": "Original additive-synthesis comparison created for this chapter. Lossless WAV preserves the demonstration signal.",
     "source": null,
     "page_url": "https://jsep16.github.io/music-theory-textbook/chapter-0/media/#missing-fundamental",
-    "qr_url": "https://jsep16.github.io/music-theory-textbook/chapter-0/media/#missing-fundamental"
+    "qr_url": "https://jsep16.github.io/music-theory-textbook/chapter-0/media/#missing-fundamental",
+    "delivery": "hosted_audio"
   }
 ]
