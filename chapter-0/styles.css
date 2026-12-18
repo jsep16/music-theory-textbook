@@ -1,0 +1,29 @@
+.chapter-heading .chapter-deck{font:italic 1.4rem/1.6 Georgia,serif;color:var(--green);max-width:40ch}
+.chapter-figure{margin:1.8rem 0 2rem;background:white}
+.chapter-figure img{display:block;width:100%;height:auto}
+.chapter-figure figcaption{padding-top:.65rem;font:13px/1.7 system-ui,sans-serif;color:var(--muted)}
+.bird-figure{max-width:560px;margin-left:auto;margin-right:auto}
+.compact-figure{max-width:450px;margin-left:auto;margin-right:auto}
+.listening-card{scroll-margin-top:100px}
+.listening-card p.media-credit{font:12px/1.7 system-ui,sans-serif;color:var(--muted);margin-top:1rem;margin-bottom:0}
+.listening-card .button{font:600 .95rem/1.5 system-ui,sans-serif}
+.video-frame{position:relative;aspect-ratio:16/9;margin:1.2rem 0;background:#102522}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.experiment-steps{padding-left:1.6rem;margin:1.3rem 0 1.8rem}
+.experiment-steps li{padding-left:.35rem;margin-bottom:.7rem}
+.table-scroll{overflow-x:auto;width:100%;margin:1.5rem 0 2rem}
+.table-scroll table{width:100%;min-width:560px;border-collapse:collapse;font:15px/1.65 system-ui,sans-serif}
+.table-scroll caption{text-align:left;font-weight:600;color:var(--green);margin-bottom:.7rem}
+.table-scroll th,.table-scroll td{border:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:top}
+.table-scroll th{background:var(--soft);color:var(--green)}
+.table-scroll th:nth-child(1){width:12%}.table-scroll th:nth-child(2){width:15%}.table-scroll th:nth-child(3){width:36%}
+.table-scroll td:nth-child(-n+2){white-space:nowrap;font-variant-numeric:tabular-nums}
+sup{font:11px/0 system-ui,sans-serif;margin-left:2px;vertical-align:super}
+sup a{padding:2px 3px}
+.source-notes ol{font:14px/1.8 system-ui,sans-serif;padding-left:1.7rem;overflow-wrap:anywhere}
+.source-notes li{padding-left:.35rem;margin-bottom:1.5rem;scroll-margin-top:100px}
+.source-notes li p{margin-bottom:.35rem}
+.note-return{font-size:12px}
+.chapter-footer{flex-wrap:wrap}
+@media(max-width:760px){.chapter-heading h1{font-size:2.65rem}.chapter-heading .chapter-deck{font-size:1.25rem}.table-scroll{margin-left:0;width:100%}.table-scroll th,.table-scroll td{padding:10px;font-size:13px}.chapter-figure figcaption{font-size:12px}}
+@media print{.listening-card{display:block;break-inside:avoid}.video-frame,.listen-actions,.audio-feedback{display:none}.source-notes{font-size:10pt}.chapter-figure{break-inside:avoid}.table-scroll{overflow:visible}.table-scroll table{min-width:0}.chapter-figure button{background:white}.note-return{display:none}}

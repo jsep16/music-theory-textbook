@@ -1,5 +1,30 @@
 [
   {
+    "number": 0,
+    "title": "The Overtone Series",
+    "page": "chapter-0/index.html",
+    "topics": [
+      ["opening", "Read and listen"],
+      ["introduction", "Introduction"],
+      ["hermit-thrush", "Why should you care?"],
+      ["harmonic-series", "Defining the overtone series"],
+      ["hearing", "How vibrations become something we hear"],
+      ["auditory-grouping", "Why can't I hear all those notes separately?"],
+      ["piano-experiment", "The piano experiment"],
+      ["harmonics-in-notation", "Putting the pattern into musical notes"],
+      ["tuning", "A detour: The piano is a compromise"],
+      ["harmony", "How far can this explain harmony?"],
+      ["pentatonic", "Bobby McFerrin and the notes we expect"],
+      ["childhood-songs", "Childhood songs and the things we learn without lessons"],
+      ["missing-fundamental", "One last experiment: Hearing something that is missing"],
+      ["returning-to-the-note", "Returning to the first note"],
+      ["musical-challenge", "Musical challenge"],
+      ["credits", "Illustration and media credits"],
+      ["sources", "Sources and notes"],
+      ["printable", "Printable chapter"]
+    ]
+  },
+  {
     "number": 1,
     "title": "Learning How Musicians Think",
     "page": "chapter-1/index.html",
