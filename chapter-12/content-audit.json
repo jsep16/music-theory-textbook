@@ -11,7 +11,7 @@
   "missing_media": [],
   "instructor_pdf_included": false,
   "student_pdf": "assets/chapter-12-print.pdf",
-  "student_pdf_sha256": "62aedb49c0dc5d12598fba53153dcae59bb5374874689c57c176e68a65f808fb",
+  "student_pdf_sha256": "b8a5ae25f424fe0affc2e24e2c6c9cd43877148efe43c284ba4506c3c502fc1b",
   "lesson_figures": 17,
   "history_photo_credit": {
     "title": "Harpsichord",
@@ -23,5 +23,10 @@
     "image": "https://iiif.micr.io/FSZnF/full/%5E1800,/0/default.webp",
     "rights": "Public Domain Mark 1.0",
     "rights_url": "https://creativecommons.org/publicdomain/mark/1.0/"
-  }
+  },
+  "edition_label": "Chapter 11",
+  "complete_print_answers": [
+    329,
+    334
+  ]
 }

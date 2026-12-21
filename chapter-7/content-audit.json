@@ -24,5 +24,10 @@
   ],
   "student_pdf": "assets/chapter-7-print.pdf",
   "instructor_pdf_included": false,
-  "missing_media": []
+  "missing_media": [],
+  "edition_label": "Chapter 7",
+  "complete_print_answers": [
+    303,
+    306
+  ]
 }

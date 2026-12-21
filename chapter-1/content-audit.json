@@ -91,5 +91,10 @@
       "printable",
       "Printable chapter"
     ]
+  ],
+  "edition_label": "Chapter 1",
+  "complete_print_answers": [
+    278,
+    278
   ]
 }

@@ -10,5 +10,10 @@
   "online_practice": "https://www.musictheory.net/exercises/keysig",
   "student_pdf": "assets/chapter-5-print.pdf",
   "instructor_pdf_included": false,
-  "missing_media": []
+  "missing_media": [],
+  "edition_label": "Chapter 5",
+  "complete_print_answers": [
+    296,
+    298
+  ]
 }

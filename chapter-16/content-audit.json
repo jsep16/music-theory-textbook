@@ -1,7 +1,7 @@
 {
   "chapter": 16,
   "title": "Voice Leading II: The Root Movement Method",
-  "pdf_sha256": "6536163661bbe1535b67dd73a288bb6f065c1ddedaad47b4186944b49b70a4cc",
+  "pdf_sha256": "8ab4d6a81039761d01cc9d27b79df31a7e44f1424a681c2253c6e4a8529f1f52",
   "pages": 15,
   "audio": [
     "vl-7",
@@ -23,5 +23,10 @@
   "transfer_questions": 8,
   "staged_workflow": false,
   "further_voice_leading_problems": 0,
-  "bach_study": false
+  "bach_study": false,
+  "edition_label": "Chapter 14",
+  "complete_print_answers": [
+    345,
+    350
+  ]
 }

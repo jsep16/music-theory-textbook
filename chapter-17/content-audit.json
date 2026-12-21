@@ -1,7 +1,7 @@
 {
   "chapter": 17,
   "title": "Voice Leading III: Figured Bass and Tendency Tones",
-  "pdf_sha256": "d307a6e1fa5903703722874a0c4186118b86b0d753f9c2a439697b16f45bb3f5",
+  "pdf_sha256": "ed25e32243cb8776f73cfd749ac378ab63ec4bee7b7bd151f72bdd28f3048eb7",
   "pages": 21,
   "audio": [
     "vl-12",
@@ -26,5 +26,10 @@
   "transfer_questions": 0,
   "staged_workflow": true,
   "further_voice_leading_problems": 3,
-  "bach_study": true
+  "bach_study": true,
+  "edition_label": "Chapter 15",
+  "complete_print_answers": [
+    351,
+    355
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "chapter": 15,
   "title": "Voice Leading I: Clear and Singable Lines",
-  "pdf_sha256": "a00496b6f690eae0295f22776c3d94ec3913c7d25540b0962751700b239ebcd5",
+  "pdf_sha256": "5357308260a89bc78cdd2f3d8b986552c30c249c22c35195e9656d7a838e7d34",
   "pages": 17,
   "audio": [
     "vl-1",
@@ -32,5 +32,10 @@
   "transfer_questions": 0,
   "staged_workflow": false,
   "further_voice_leading_problems": 0,
-  "bach_study": false
+  "bach_study": false,
+  "edition_label": "Chapter 13",
+  "complete_print_answers": [
+    339,
+    344
+  ]
 }

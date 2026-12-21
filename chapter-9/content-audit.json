@@ -11,9 +11,9 @@
   },
   "keys": [
     "D major",
-    "E\u266d major",
+    "E♭ major",
     "A major",
-    "B\u266d major"
+    "B♭ major"
   ],
   "clefs": [
     "treble",
@@ -23,5 +23,10 @@
   ],
   "student_pdf": "assets/chapter-9-print.pdf",
   "instructor_pdf_included": false,
-  "missing_media": []
+  "missing_media": [],
+  "edition_label": "Chapter 8",
+  "complete_print_answers": [
+    307,
+    308
+  ]
 }

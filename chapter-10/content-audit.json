@@ -1,5 +1,5 @@
 {
-  "student_pdf_sha256": "5469c511670ba747f5bfee267a391fcaa9d73f5a6b957fe16c2eba754672bd08",
+  "student_pdf_sha256": "e67e078f3774017866a9730a92affd1c0aae4a48869f4e64d4743d7a60884421",
   "audio_placements": 17,
   "audio_players": 23,
   "videos": 2,
@@ -18,5 +18,10 @@
     ],
     "RN-9": "First passage of RN-10"
   },
-  "instructor_pdf_included": false
+  "instructor_pdf_included": false,
+  "edition_label": "Chapter 9",
+  "complete_print_answers": [
+    309,
+    318
+  ]
 }

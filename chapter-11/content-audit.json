@@ -12,7 +12,12 @@
   "pending": [],
   "student_pdf": "assets/chapter-11-print.pdf",
   "instructor_pdf_included": false,
-  "student_pdf_sha256": "818a84e114b561a7a97d93ffe1e38efe3da23620c6be6c703d5c9ba631e02e16",
+  "student_pdf_sha256": "df691b8f9e94f79a11e1f89d4dff424ed22426c8b9a22c3b7004e5b620d09140",
   "student_pdf_pages": 28,
-  "student_pdf_listening_cards": 29
+  "student_pdf_listening_cards": 29,
+  "edition_label": "Chapter 10",
+  "complete_print_answers": [
+    319,
+    328
+  ]
 }

@@ -19,5 +19,10 @@
   "student_pdf": "assets/chapter-6-print.pdf",
   "instructor_pdf_included": false,
   "missing_media": [],
-  "seventh_chords_deferred": true
+  "seventh_chords_deferred": true,
+  "edition_label": "Chapter 6",
+  "complete_print_answers": [
+    299,
+    302
+  ]
 }
