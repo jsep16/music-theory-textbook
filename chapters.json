@@ -71,6 +71,7 @@
       ["enharmonic", "Enharmonic intervals"],
       ["identify", "Identify the interval"],
       ["construct", "Write the upper note"],
+      ["chorale-practice", "Chorale interval practice"],
       ["practice-online", "Practice online"]
     ]
   },
